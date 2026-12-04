@@ -1,7 +1,7 @@
 {
   "name": "@foae/opencode-timings",
   "version": "0.4.0",
-  "description": "OpenCode TUI sidebar panel showing per-session timing: total API/inference time, wall-clock, turns, average and slowest turn. Zero context-window pollution.",
+  "description": "OpenCode TUI sidebar panel showing per-session timing and token metrics: assistant turn time, wall-clock, turns, average/slowest turn, tok/s, and token totals. Zero context-window pollution.",
   "license": "MIT",
   "author": "foae",
   "type": "module",
@@ -24,7 +24,9 @@
     "timing",
     "duration",
     "metrics",
-    "session"
+    "session",
+    "token-usage",
+    "throughput"
   ],
   "oc-plugin": [
     "tui"
