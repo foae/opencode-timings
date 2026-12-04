@@ -219,7 +219,7 @@ function packRow(...segments: string[]): string {
 // reader inferring what an unlabeled number or glyph means. Each field toggles
 // exactly one value; values that share a line drop out individually when their
 // field is off. Fancy and simple render identically except that fancy draws the
-// gauge bar on the ratio row and adds the per-turn sparkline.
+// gauge bar on the ratio row and adds the two sparklines (per-turn and speed).
 export function buildRows(t: Timing, mode: Mode, fields: Fields): string[] {
   const rows: string[] = []
 
